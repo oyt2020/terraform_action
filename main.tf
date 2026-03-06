@@ -21,7 +21,7 @@ data "aws_ami" "amazon_linux_2023" {
 data "aws_vpc" "default_vpc" {
 	filter {
 		name = "name"
-		value = ["default"]
+		values = ["default"]
 	}
 }
 
